@@ -1,0 +1,2 @@
+*/5 * * * * /home/ubuntu/kulup-sunucu/duyuru.sh
+-rwxr-xr-x 1 ubuntu ubuntu 549 Dec 20 22:06 duyuru.sh

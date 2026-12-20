@@ -1,0 +1,4 @@
+22 Aralık: Linux komutları ve terminal atölyesi
+24 Aralık: Git ve GitHub ile takım çalışması
+28 Aralık: Siber güvenliğe giriş semineri
+30 Aralık: Dönem sonu proje değerlendirme toplantısı
